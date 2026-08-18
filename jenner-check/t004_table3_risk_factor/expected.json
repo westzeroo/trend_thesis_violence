@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T11:46:20Z",
+  "_captured_run_id": "r_06eefa601a2d47d79a25ec178e1704db",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Multi-output DATA step splits stream into: bf_risk dur_risk",
+    "NOTE: PROC SURVEYLOGISTIC completed.",
+    "NOTE: Processing inline DATALINES (18 lines)"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_preprocessing_derive",
+  "source_file": "Data preprocessing.sas",
+  "source_blob_sha": "26f4df87dc01030e421a541c5324fc797dadd81b",
+  "source_commit": "71472fcc66168cb41cd468b63b6578b6070c2406",
+  "notes": "Derives region/bmi/bmi_g/alcohol_freq/smoking/depression/EDU_M/edu_f/PARENTS_EDU/violence/period/weight from a KYRBS-shaped raw extract (Korea Youth Risk Behavior Survey, an aggregate school survey with coded categorical columns, no individual identifiers). Replaced the hardcoded `libname a/b 'C:\\Users\\...\\KYRBS\\data'` with 20 inline mock rows matching the kept-column shape and value codes; every IF/THEN derivation rule, BMI percentile cut point, period grouping, and weight-ratio rule is copied verbatim from the source. 18 of 20 rows survive the age/height/weight deletion rules, same as the original logic would apply."
+}

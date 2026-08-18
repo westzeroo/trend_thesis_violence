@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_table1_surveyfreq",
+  "source_file": "Table1.sas",
+  "source_blob_sha": "cb7e5690338b335ffd850c1c38c615d735a61f80",
+  "source_commit": "71472fcc66168cb41cd468b63b6578b6070c2406",
+  "notes": "Runs the repo's Table1 descriptive-statistics block (crude and weighted PROC SURVEYFREQ crosstabs by period, PROC MEANS by period, PROC SORT, and the weighted-total PROC SURVEYFREQ under strata/cluster/weight) against an inline mock dataset shaped like the pipeline's already-derived kyrbs_12_22 extract. Every PROC step, option, and TABLE/VAR list is copied verbatim from the source; only the LIBNAME-backed input dataset is replaced."
+}

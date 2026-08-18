@@ -1,0 +1,405 @@
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+region    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+1                 8     44.44            8        44.44
+2                10     55.56           18       100.00
+
+                                 Cumulative    Cumulative
+sex    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+1              9     50.00            9        50.00
+2              9     50.00           18       100.00
+
+                                   Cumulative    Cumulative
+bmi_g    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+2               18    100.00           18       100.00
+
+                                          Cumulative    Cumulative
+alcohol_freq    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0                       8     44.44            8        44.44
+1                       9     50.00           17        94.44
+2                       1      5.56           18       100.00
+
+                                     Cumulative    Cumulative
+smoking    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+0                 11     61.11           11        61.11
+1                  7     38.89           18       100.00
+
+                                         Cumulative    Cumulative
+PARENTS_EDU    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+0                      6     33.33            6        33.33
+1                     11     61.11           17        94.44
+2                      1      5.56           18       100.00
+
+                                   Cumulative    Cumulative
+e_ses    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1                3     16.67            3        16.67
+2                5     27.78            8        44.44
+3                6     33.33           14        77.78
+4                4     22.22           18       100.00
+
+                                      Cumulative    Cumulative
+e_s_rcrd    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+1                   5     27.78            5        27.78
+2                   6     33.33           11        61.11
+3                   4     22.22           15        83.33
+4                   3     16.67           18       100.00
+
+                                        Cumulative    Cumulative
+depression    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+0                     9     50.00            9        50.00
+1                     9     50.00           18       100.00
+
+                                      Cumulative    Cumulative
+violence    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+0                  13     72.22           13        72.22
+1                   5     27.78           18       100.00
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                9
+  Number of Clusters              9
+  Number of Observations         18
+  Number of Events                5
+  Number of Non-Events           13
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         21.1478
+  AIC                       25.1478
+  SC                        26.9286
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                            -0.665609        0.781090     -0.8522      0.5507
+sex                   2              -0.280641        0.847672     -0.3311      0.7965
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+sex 2 vs 1                    0.7553
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      32.3
+  Percent Discordant      18.5
+  c Statistic           0.5692
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                9
+  Number of Clusters              9
+  Number of Observations         18
+  Number of Events                5
+  Number of Non-Events           13
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         21.1478
+  AIC                       25.1478
+  SC                        26.9286
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                            -0.946250        0.858415     -1.1023      0.4690
+sex                   1               0.280641        0.847672      0.3311      0.7965
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+sex 1 vs 2                    1.3240
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      32.3
+  Percent Discordant      18.5
+  c Statistic           0.5692
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                9
+  Number of Clusters              9
+  Number of Observations         18
+  Number of Events                5
+  Number of Non-Events           13
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         21.3329
+  AIC                       25.3329
+  SC                        27.1136
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                            -0.872974        0.871096     -1.0022      0.4993
+region                2               0.160884        0.889818      0.1808      0.8861
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+region 2 vs 1                 1.1745
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      27.7
+  Percent Discordant      21.5
+  c Statistic           0.5308
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                9
+  Number of Clusters              9
+  Number of Observations         18
+  Number of Events                5
+  Number of Non-Events           13
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         21.3329
+  AIC                       25.3329
+  SC                        27.1136
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                            -0.712090        0.780252     -0.9126      0.5291
+region                1              -0.160884        0.889818     -0.1808      0.8861
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+region 1 vs 2                 0.8514
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      27.7
+  Percent Discordant      21.5
+  c Statistic           0.5308
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                9
+  Number of Clusters              9
+  Number of Observations         18
+  Number of Events                5
+  Number of Non-Events           13
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         20.8078
+  AIC                       26.8078
+  SC                        29.4789
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                            -0.588453        0.913798     -0.6440      0.6358
+PARENTS_EDU           1              -0.266045        0.923366     -0.2881      0.8214
+PARENTS_EDU           2              -1.523778        1.446235     -1.0536      0.4834
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+PARENTS_EDU 1 vs 0            0.7664
+PARENTS_EDU 2 vs 0            0.2179
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      32.3
+  Percent Discordant      18.5
+  c Statistic           0.5692
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                9
+  Number of Clusters              9
+  Number of Observations         18
+  Number of Events                5
+  Number of Non-Events           13
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         20.8078
+  AIC                       26.8078
+  SC                        29.4789
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                            -0.854498        0.759998     -1.1243      0.4628
+PARENTS_EDU           0               0.266045        0.923366      0.2881      0.8214
+PARENTS_EDU           2              -1.257733        1.170724     -1.0743      0.4772
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+PARENTS_EDU 0 vs 1            1.3048
+PARENTS_EDU 2 vs 1            0.2843
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      32.3
+  Percent Discordant      18.5
+  c Statistic           0.5692
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                9
+  Number of Clusters              9
+  Number of Observations         18
+  Number of Events                5
+  Number of Non-Events           13
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         20.8078
+  AIC                       26.8078
+  SC                        29.4789
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                            -2.112231        1.120968     -1.8843      0.3106
+PARENTS_EDU           0               1.523778        1.446235      1.0536      0.4834
+PARENTS_EDU           1               1.257733        1.170724      1.0743      0.4772
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+PARENTS_EDU 0 vs 2            4.5895
+PARENTS_EDU 1 vs 2            3.5174
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      32.3
+  Percent Discordant      18.5
+  c Statistic           0.5692
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                9
+  Number of Clusters              9
+  Number of Observations         18
+  Number of Events                5
+  Number of Non-Events           13
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         21.3605
+  AIC                       25.3605
+  SC                        27.1412
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                            -1.857047        0.800336     -2.3203      0.2591
+smoking               1               2.394306        0.809102      2.9592      0.2075
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+smoking 1 vs 0               10.9606
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      41.5
+  Percent Discordant      12.3
+  c Statistic           0.6462
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                9
+  Number of Clusters              9
+  Number of Observations         18
+  Number of Events                5
+  Number of Non-Events           13
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         21.3605
+  AIC                       25.3605
+  SC                        27.1412
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                             0.537259        0.787092      0.6826      0.6187
+smoking               0              -2.394306        0.809102     -2.9592      0.2075
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+smoking 0 vs 1                0.0912
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      41.5
+  Percent Discordant      12.3
+  c Statistic           0.6462
