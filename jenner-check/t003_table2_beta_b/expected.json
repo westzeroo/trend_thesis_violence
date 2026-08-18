@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T11:46:20Z",
+  "_captured_run_id": "r_e91c4c779f834985ad66f9317a50ef6d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Multi-output DATA step splits stream into: before_pan19 during_pan19",
+    "NOTE: PROC SURVEYFREQ completed.",
+    "NOTE: PROC SURVEYREG completed.",
+    "NOTE: ODS Graphics is OFF."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

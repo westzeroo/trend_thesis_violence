@@ -1,0 +1,31 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA kyrbs_12_22
+
+NOTE: Processing inline DATALINES (18 lines)
+
+NOTE: Read 18 rows from DATALINES.
+NOTE: Wrote kyrbs_12_22 (18 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SURVEYFREQ data=kyrbs_12_22
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYFREQ completed.
+NOTE: PROC SURVEYFREQ data=kyrbs_12_22
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYFREQ completed.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=kyrbs_12_22
+
+NOTE: Read 18 rows from kyrbs_12_22.
+NOTE: Wrote kyrbs_12_22 (18 rows, 16 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SURVEYFREQ data=kyrbs_12_22
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYFREQ completed.

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_table2_beta_b",
+  "source_file": "Table2.sas",
+  "source_blob_sha": "27787ab0197203959c90063a391e70d32b50bd36",
+  "source_commit": "71472fcc66168cb41cd468b63b6578b6070c2406",
+  "notes": "Exercises the repo's own %beta_b(var_name) macro (defined in Table2.sas) against an inline mock of the derived kyrbs_12_22 extract: derives a subset of the vio_* binary indicator columns, splits into before/during-pandemic subsets by period, then calls %beta_b once per indicator to fit a PROC SURVEYREG trend model (vio_dg = period) under the strata/cluster/weight survey design. The macro body and derivation logic are copied verbatim; the call list is trimmed from the source's ~29 columns to 7 representative ones to keep bundle runtime small (same PROC repeated per target column)."
+}

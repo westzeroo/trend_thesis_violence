@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_table3_risk_factor",
+  "source_file": "Table3.sas",
+  "source_blob_sha": "f00e17ed47c8bba6c9f1471304618c3ac86d3283",
+  "source_commit": "71472fcc66168cb41cd468b63b6578b6070c2406",
+  "notes": "Exercises the repo's own %risk_factor(ref_value, class_variable) macro (defined in Table3.sas) against an inline mock of the derived risk_1/vio_dg extract: splits into before/during-pandemic subsets by period, then calls %risk_factor with a representative subset of (reference level, predictor) pairs to fit PROC SURVEYLOGISTIC models of vio_dg under the strata/cluster/weight survey design. The macro body is copied verbatim; the call list is trimmed from the source's ~30 calls to 9 representative ones (sex, region, PARENTS_EDU, smoking) to keep bundle runtime small."
+}

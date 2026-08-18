@@ -1,0 +1,344 @@
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+V_TRT    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1               14     70.00           14        70.00
+2                6     30.00           20       100.00
+                                                  The MEANS Procedure
+
+                                                Analysis Variable : ht
+
+                                               N
+                                      sex    Obs          Minimum          Maximum
+                                      --------------------------------------------
+                                      1       10      165.0000000      178.0000000
+                                      2       10      155.0000000      163.0000000
+                                      --------------------------------------------
+
+                                                Analysis Variable : wt
+
+                                                N
+                                       sex    Obs         Minimum         Maximum
+                                       ------------------------------------------
+                                       1       10      54.0000000      74.0000000
+                                       2       10      45.0000000      53.0000000
+                                       ------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+ctype    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+A               10     50.00           10        50.00
+B               10     50.00           20       100.00
+
+                                 Cumulative    Cumulative
+age    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+14             3     15.00            3        15.00
+15             6     30.00            9        45.00
+16             5     25.00           14        70.00
+17             5     25.00           19        95.00
+18             1      5.00           20       100.00
+
+                                 Cumulative    Cumulative
+sex    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+1             10     50.00           10        50.00
+2             10     50.00           20       100.00
+
+                                     Cumulative    Cumulative
+ac_days    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+1                  8     40.00            8        40.00
+2                  6     30.00           14        70.00
+3                  4     20.00           18        90.00
+4                  1      5.00           19        95.00
+8888               1      5.00           20       100.00
+
+                                   Cumulative    Cumulative
+tc_lt    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1               11     55.00           11        55.00
+2                9     45.00           20       100.00
+
+                                     Cumulative    Cumulative
+e_edu_m    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+1                 10     50.00           10        50.00
+2                  7     35.00           17        85.00
+3                  3     15.00           20       100.00
+
+                                     Cumulative    Cumulative
+e_edu_f    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+1                  8     40.00            8        40.00
+2                  8     40.00           16        80.00
+3                  4     20.00           20       100.00
+
+                                   Cumulative    Cumulative
+e_ses    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1                4     20.00            4        20.00
+2                5     25.00            9        45.00
+3                6     30.00           15        75.00
+4                5     25.00           20       100.00
+
+                                      Cumulative    Cumulative
+e_s_rcrd    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+1                   5     25.00            5        25.00
+2                   6     30.00           11        55.00
+3                   5     25.00           16        80.00
+4                   4     20.00           20       100.00
+
+                                   Cumulative    Cumulative
+m_sad    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1               10     50.00           10        50.00
+2               10     50.00           20       100.00
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+region    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+1                10     50.00           10        50.00
+2                10     50.00           20       100.00
+                                                  The MEANS Procedure
+
+ Variable        Minimum        Maximum
+ --------------------------------------
+ age          14.0000000     18.0000000
+ --------------------------------------
+
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+ctype    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+A               10     50.00           10        50.00
+B               10     50.00           20       100.00
+
+                                 Cumulative    Cumulative
+age    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+14             3     15.00            3        15.00
+15             6     30.00            9        45.00
+16             5     25.00           14        70.00
+17             5     25.00           19        95.00
+18             1      5.00           20       100.00
+
+                                 Cumulative    Cumulative
+sex    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+1             10     50.00           10        50.00
+2             10     50.00           20       100.00
+
+                                     Cumulative    Cumulative
+ac_days    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+1                  8     40.00            8        40.00
+2                  6     30.00           14        70.00
+3                  4     20.00           18        90.00
+4                  1      5.00           19        95.00
+8888               1      5.00           20       100.00
+
+                                   Cumulative    Cumulative
+tc_lt    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1               11     55.00           11        55.00
+2                9     45.00           20       100.00
+
+                                     Cumulative    Cumulative
+e_edu_m    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+1                 10     50.00           10        50.00
+2                  7     35.00           17        85.00
+3                  3     15.00           20       100.00
+
+                                     Cumulative    Cumulative
+e_edu_f    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+1                  8     40.00            8        40.00
+2                  8     40.00           16        80.00
+3                  4     20.00           20       100.00
+
+                                   Cumulative    Cumulative
+e_ses    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1                4     20.00            4        20.00
+2                5     25.00            9        45.00
+3                6     30.00           15        75.00
+4                5     25.00           20       100.00
+
+                                      Cumulative    Cumulative
+e_s_rcrd    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+1                   5     25.00            5        25.00
+2                   6     30.00           11        55.00
+3                   5     25.00           16        80.00
+4                   4     20.00           20       100.00
+
+                                   Cumulative    Cumulative
+m_sad    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1               10     50.00           10        50.00
+2               10     50.00           20       100.00
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+sex    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+1             10     50.00           10        50.00
+2             10     50.00           20       100.00
+                                                  The MEANS Procedure
+
+ Variable        Minimum        Maximum
+ --------------------------------------
+ bmi          18.7304891     23.3556369
+ --------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable       5th Pctl    95th Pctl
+ ------------------------------------
+ bmi          18.7304891   23.3556369
+ ------------------------------------
+
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+ac_days    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+1                  7     38.89            7        38.89
+2                  6     33.33           13        72.22
+3                  3     16.67           16        88.89
+4                  1      5.56           17        94.44
+8888               1      5.56           18       100.00
+                                                   The FREQ Procedure
+
+                                          Cumulative    Cumulative
+alcohol_freq    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+0                       8     44.44            8        44.44
+1                       9     50.00           17        94.44
+2                       1      5.56           18       100.00
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+tc_lt    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1               10     55.56           10        55.56
+2                8     44.44           18       100.00
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+e_ses    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1                3     16.67            3        16.67
+2                5     27.78            8        44.44
+3                6     33.33           14        77.78
+4                4     22.22           18       100.00
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+e_ses    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1                3     16.67            3        16.67
+2                5     27.78            8        44.44
+3                6     33.33           14        77.78
+4                4     22.22           18       100.00
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+e_s_rcrd    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+1                   5     27.78            5        27.78
+2                   6     33.33           11        61.11
+3                   4     22.22           15        83.33
+4                   3     16.67           18       100.00
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+m_sad    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1                9     50.00            9        50.00
+2                9     50.00           18       100.00
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+depression    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+0                     9     50.00            9        50.00
+1                     9     50.00           18       100.00
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+EDU_M    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1               15     83.33           15        83.33
+2                3     16.67           18       100.00
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+edu_f    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1               14     77.78           14        77.78
+2                4     22.22           18       100.00
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+EDU_M    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1               15     83.33           15        83.33
+2                3     16.67           18       100.00
+
+                                   Cumulative    Cumulative
+edu_f    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1               14     77.78           14        77.78
+2                4     22.22           18       100.00
+                                                   The FREQ Procedure
+
+                                         Cumulative    Cumulative
+PARENTS_EDU    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+1                     12     66.67           12        66.67
+2                      6     33.33           18       100.00
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+V_TRT    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1               12     66.67           12        66.67
+2                6     33.33           18       100.00
+                                                   The FREQ Procedure
+
+                                      Cumulative    Cumulative
+violence    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+0                  12     66.67           12        66.67
+1                   6     33.33           18       100.00
+
+  Obs  obs  year  ctype  age  sex   ht  wt  ac_days  tc_lt  e_edu_m  e_edu_f  e_ses  e_s_rcrd  m_sad  V_TRT  strata  cluster     w  region            bmi  bmi_g  alcohol_freq  smoking  depression  EDU_M  edu_f  PARENTS_EDU  violence  period        weight
+-----  ---  ----  -----  ---  ---  ---  --  -------  -----  -------  -------  -----  --------  -----  -----  ------  -------  ----  ------  -------------  -----  ------------  -------  ----------  -----  -----  -----------  --------  ------  ------------
+    1    6  2015  B       16    2  155  45        1      2        1        1      2         1      2      2     103       14  11.5       2  18.7304890739      2             0        1           1      1      1            1         1       2  3.8333333333
+    2   16  2020  B       15    2  156  46        1      1        1        3      4         3      2      1     108       18  10.8       2  18.9020381328      2             0        0           1      1      2            2         0       4          10.8
+    3   10  2019  B       17    2  157  47        3      2        1        2      2         4      2      1     105       15  10.6       2  19.0677106576      2             1        1           1      1      1            1         0       3           5.3
+    4    2  2012  A       16    2  158  48        2      2        2        1      2         1      2      1     101       12  11.8       1  19.2276878705      2             1        1           1      1      1            1         0       1  3.9333333333
+    5   12  2021  B       15    2  159  49        2      2        1        1      4         3      2      2     106       16    11       2  19.3821446936      2             1        1           1      1      1            1         1       5            11
+    6    4  2013  B       17    2  160  50        3      1        3        3      1         4      2      1     102       13  10.9       2       19.53125      2             1        0           1      2      2            2         0       1  3.6333333333
+    7   11  2020  A       14    1  166  54        1      1        2        3      3         2      1      1     106       11  12.9       1  19.5964581216      2             0        0           0      1      2            2         0       4          12.9
+    8   14  2022  B       16    2  161  51        3      1        2        1      2         2      2      1     107       17  11.4       2  19.6751668531      2             1        0           1      1      1            1         0       6          11.4
+    9    8  2017  B       15    2  162  52        2      2        2        2      4         2      2      1     104       12  11.2       2  19.8140527359      2             1        1           1      1      1            1         0       2  3.7333333333
+   10   18  2018  B       17    2  163  53     8888      2        1        2      2         2      2      2     109       19  11.1       2  19.9480597689      2             0        1           1      1      1            1         1       3          5.55
+   11    1  2012  A       15    1  165  55        1      1        1        1      3         2      1      1     101       11  12.4       1   20.202020202      2             0        0           0      1      1            1         0       1  4.1333333333
+   12    7  2016  A       17    1  168  58        4      1        1        3      3         3      1      1     104       11  12.7       1  20.5498866213      2             2        0           0      1      2            2         0       2  4.2333333333
+   13   15  2021  A       17    1  169  60        2      2        3        2      1         4      1      2     108       11  12.2       1  21.0076677987      2             1        1           0      2      1            2         1       5          12.2
+   14    3  2013  B       14    1  170  62        1      2        1        2      4         3      1      2     102       11  13.1       2  21.4532871972      2             0        1           0      1      1            1         1       1  4.3666666667
+   15   17  2019  A       16    1  171  63        2      1        2        1      3         1      1      1     109       11  12.6       1  21.5450907972      2             1        0           0      1      1            1         0       3           6.3
+   16    5  2014  A       15    1  172  65        2      1        2        2      3         2      1      1     103       11    12       1  21.9713358572      2             1        0           0      1      1            1         0       1             4
+   17    9  2018  A       16    1  175  70        1      1        3        1      1         1      1      2     105       11  13.5       1  22.8571428571      2             0        0           0      2      1            2         1       3          6.75
+   18   13  2022  A       18    1  178  74        1      1        1        2      3         1      1      1     107       11  13.8       1  23.3556369145      2             0        0           0      1      1            1         0       6          13.8
+

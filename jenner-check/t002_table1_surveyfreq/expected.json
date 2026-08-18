@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T11:46:20Z",
+  "_captured_run_id": "r_17087485b2eb48fbaf2e228fa18231f1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (18 lines)",
+    "NOTE: Read 18 rows from DATALINES.",
+    "NOTE: PROC SURVEYFREQ completed.",
+    "NOTE: PROC SORT statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,411 @@
+
+                        The SURVEYFREQ Procedure
+
+  Table of vio_male
+
+vio_male          Frequency      Wgt Freq     Percent   Std Error
+-----------------------------------------------------------------
+0.0                       6         45.37       66.05    0.000000
+1.0                       3         23.32       33.95    0.000000
+Total                     9         68.68      100.00            
+-----------------------------------------------------------------
+  Table of vio_female
+
+vio_female        Frequency      Wgt Freq     Percent   Std Error
+-----------------------------------------------------------------
+0.0                       7         42.63       72.04    0.000000
+1.0                       2         16.55       27.96    0.000000
+Total                     9         59.18      100.00            
+-----------------------------------------------------------------
+  Table of vio_smk0
+
+vio_smk0          Frequency      Wgt Freq     Percent   Std Error
+-----------------------------------------------------------------
+0.0                       9         71.20       86.50    0.051993
+1.0                       2         11.12       13.50    0.051993
+Total                    11         82.32      100.00            
+-----------------------------------------------------------------
+  Table of vio_smk1
+
+vio_smk1          Frequency      Wgt Freq     Percent   Std Error
+-----------------------------------------------------------------
+0.0                       4         16.80       36.88    0.000000
+1.0                       3         28.75       63.12    0.000000
+Total                     7         45.55      100.00            
+-----------------------------------------------------------------
+  Table of vio_sad0
+
+vio_sad0          Frequency      Wgt Freq     Percent   Std Error
+-----------------------------------------------------------------
+0.0                       9         63.13      100.00    0.000000
+Total                     9         63.13      100.00            
+-----------------------------------------------------------------
+  Table of vio_sad1
+
+vio_sad1          Frequency      Wgt Freq     Percent   Std Error
+-----------------------------------------------------------------
+0.0                       4         24.87       38.41    0.188011
+1.0                       5         39.87       61.59    0.188011
+Total                     9         64.73      100.00            
+-----------------------------------------------------------------
+  Table of vio_dg
+
+vio_dg            Frequency      Wgt Freq     Percent   Std Error
+-----------------------------------------------------------------
+0.0                      13         88.00       68.82    0.149125
+1.0                       5         39.87       31.18    0.149125
+Total                    18        127.87      100.00            
+-----------------------------------------------------------------
+
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          12
+
+  Dependent Variable: vio_dg
+
+  Stratum Variables: strata
+  Cluster Variables: cluster
+  Weight Variable: WEIGHT
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                  -0.022439        0.367324     -0.0611      0.9612       -4.689736        4.644859
+period                      0.155313        0.208983      0.7432      0.5931       -2.500074        2.810700
+------------------------------------------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                   0.022439        0.350960        0.367324
+period                      0.155313        0.155969        0.208983
+--------------------------------------------------------------------
+
+  R-Square = 0.0902
+  Root MSE = 1.0311
+  Dependent Mean = 0.2989
+  Denominator DF = 1
+  Model DF = 10
+  MSE = 1.0631
+
+  Estimated Covariance Matrix
+
+                    Intercept        PERIOD
+Intercept            0.134927     -0.070755
+PERIOD              -0.070755      0.043674
+
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          10
+
+  Dependent Variable: vio_dg
+
+  Stratum Variables: strata
+  Cluster Variables: cluster
+  Weight Variable: WEIGHT
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                   0.646344        0.577075      1.1200      0.4640       -6.686091        7.978778
+period                     -0.061215        0.106586     -0.5743      0.6681       -1.415518        1.293087
+------------------------------------------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                   0.646344        0.697256        0.577075
+period                      0.061215        0.149741        0.106586
+--------------------------------------------------------------------
+
+  R-Square = 0.0205
+  Root MSE = 1.6551
+  Dependent Mean = 0.3698
+  Denominator DF = 1
+  Model DF = 8
+  MSE = 2.7393
+
+  Estimated Covariance Matrix
+
+                    Intercept        PERIOD
+Intercept            0.333016     -0.057952
+PERIOD              -0.057952      0.011361
+
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          12
+
+  Dependent Variable: vio_male
+
+  Stratum Variables: strata
+  Cluster Variables: cluster
+  Weight Variable: WEIGHT
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                   0.201116        0.000000                  0.0000        0.201116        0.201116
+period                      0.085280        0.000000                  0.0000        0.085280        0.085280
+------------------------------------------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                   0.201116        0.572173        0.000000
+period                      0.085280        0.257648        0.000000
+--------------------------------------------------------------------
+
+  R-Square = 0.0267
+  Root MSE = 1.3021
+  Dependent Mean = 0.3733
+  Denominator DF = 1
+  Model DF = 4
+  MSE = 1.6954
+
+  Estimated Covariance Matrix
+
+                    Intercept        PERIOD
+Intercept            0.000000      0.000000
+PERIOD               0.000000      0.000000
+
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          12
+
+  Dependent Variable: vio_female
+
+  Stratum Variables: strata
+  Cluster Variables: cluster
+  Weight Variable: WEIGHT
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                  -0.359126        0.000000                  0.0000       -0.359126       -0.359126
+period                      0.269345        0.000000                  0.0000        0.269345        0.269345
+------------------------------------------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                   0.359126        0.470616        0.000000
+period                      0.269345        0.206097        0.000000
+--------------------------------------------------------------------
+
+  R-Square = 0.2992
+  Root MSE = 0.8744
+  Dependent Mean = 0.2136
+  Denominator DF = 1
+  Model DF = 4
+  MSE = 0.7646
+
+  Estimated Covariance Matrix
+
+                    Intercept        PERIOD
+Intercept            0.000000      0.000000
+PERIOD               0.000000      0.000000
+
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          12
+
+  Dependent Variable: vio_smk0
+
+  Stratum Variables: strata
+  Cluster Variables: cluster
+  Weight Variable: WEIGHT
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                   0.107622        0.377474      0.2851      0.8232       -4.688634        4.903878
+period                      0.117965        0.131963      0.8939      0.5356       -1.558789        1.794720
+------------------------------------------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                   0.107622        0.467672        0.377474
+period                      0.117965        0.220359        0.131963
+--------------------------------------------------------------------
+
+  R-Square = 0.0542
+  Root MSE = 1.1846
+  Dependent Mean = 0.3327
+  Denominator DF = 1
+  Model DF = 5
+  MSE = 1.4033
+
+  Estimated Covariance Matrix
+
+                    Intercept        PERIOD
+Intercept            0.142486     -0.049813
+PERIOD              -0.049813      0.017414
+
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          12
+
+  Dependent Variable: vio_smk1
+
+  Stratum Variables: strata
+  Cluster Variables: cluster
+  Weight Variable: WEIGHT
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                  -0.451751        0.000000                  0.0000       -0.451751       -0.451751
+period                      0.303131        0.000000                  0.0000        0.303131        0.303131
+------------------------------------------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                   0.451751        0.684239        0.000000
+period                      0.303131        0.281713        0.000000
+--------------------------------------------------------------------
+
+  R-Square = 0.2785
+  Root MSE = 1.0017
+  Dependent Mean = 0.2483
+  Denominator DF = 1
+  Model DF = 3
+  MSE = 1.0034
+
+  Estimated Covariance Matrix
+
+                    Intercept        PERIOD
+Intercept            0.000000      0.000000
+PERIOD               0.000000      0.000000
+
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          12
+
+  Dependent Variable: vio_sad0
+
+  Stratum Variables: strata
+  Cluster Variables: cluster
+  Weight Variable: WEIGHT
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                   0.000000        0.000000                                0.000000        0.000000
+period                      0.000000        0.000000                                0.000000        0.000000
+------------------------------------------------------------------------------------------------------------
+
+  R-Square = 0.0000
+  Root MSE = 0.0000
+  Dependent Mean = 0.0000
+  Denominator DF = 1
+  Model DF = 4
+  MSE = 0.0000
+
+  Estimated Covariance Matrix
+
+                    Intercept        PERIOD
+Intercept            0.000000      0.000000
+PERIOD               0.000000      0.000000
+
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          12
+
+  Dependent Variable: vio_sad1
+
+  Stratum Variables: strata
+  Cluster Variables: cluster
+  Weight Variable: WEIGHT
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                  -0.064870        0.042227     -1.5362      0.3674       -0.601409        0.471668
+period                      0.324605        0.042233      7.6860      0.0824       -0.212020        0.861230
+------------------------------------------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                   0.064870        0.460750        0.042227
+period                      0.324605        0.209471        0.042233
+--------------------------------------------------------------------
+
+  R-Square = 0.3751
+  Root MSE = 1.0431
+  Dependent Mean = 0.5821
+  Denominator DF = 1
+  Model DF = 4
+  MSE = 1.0881
+
+  Estimated Covariance Matrix
+
+                    Intercept        PERIOD
+Intercept            0.001783     -0.001783
+PERIOD              -0.001783      0.001784
+
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          12
+
+  Dependent Variable: vio_dg
+
+  Stratum Variables: strata
+  Cluster Variables: cluster
+  Weight Variable: WEIGHT
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                  -0.022439        0.367324     -0.0611      0.9612       -4.689736        4.644859
+period                      0.155313        0.208983      0.7432      0.5931       -2.500074        2.810700
+------------------------------------------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                   0.022439        0.350960        0.367324
+period                      0.155313        0.155969        0.208983
+--------------------------------------------------------------------
+
+  R-Square = 0.0902
+  Root MSE = 1.0311
+  Dependent Mean = 0.2989
+  Denominator DF = 1
+  Model DF = 10
+  MSE = 1.0631
+
+  Estimated Covariance Matrix
+
+                    Intercept        PERIOD
+Intercept            0.134927     -0.070755
+PERIOD              -0.070755      0.043674
+
